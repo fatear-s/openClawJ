@@ -41,7 +41,7 @@ public class Agent {
 
         ChatClient chatClient = ChatClient.builder(chatModel)
                 .defaultSystem(def.systemPrompt())
-                .defaultTools(tools)
+                .defaultToolCallbacks(tools)
                 .build();
 
         return new AgentSession(chatClient, def);

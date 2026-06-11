@@ -6,11 +6,12 @@ spring:
     banner-mode: "off"
   ai:
     openai:
-      api-key: ${OPENAI_API_KEY:}
-      base-url: ${OPENAI_BASE_URL:}
+      api-key: sk-kimi-pU7dNATgWf2sSYhjvzATq4UdEiEq9McQNYaPbz5Zu0F5wLQboeI4bPv4xfs0ioE6
+      base-url: https://api.kimi.com
       chat:
+        completions-path: /coding/v1/chat/completions
         options:
-          model: gpt-4o-mini
+          model: openai/kimi-for-coding
           temperature: 0.7
           max-tokens: 2048
 
